@@ -1,1 +1,0 @@
-Welcome to the spf13-vim wiki!
